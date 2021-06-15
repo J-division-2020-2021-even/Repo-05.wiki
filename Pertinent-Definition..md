@@ -14,7 +14,8 @@
 |10)|Need an option for self-sterilization?	|yes|||			yes|
 |11)| How many trays should the machine hold at a time?|	1||yes||
 |12)|How many trays of petri plates should be filled in an hour?	|4trays	||	yes||
-|13)|Should the machine show start and stop on the display?	|If possible, yes|yes|||	
+|13)|Should the machine show start and stop on the display?	|If possible, yes|yes|||
+|14)|how user friendly must be your machine ?|user friendly such that even uneducated person can be able to use|yes||| 
 
 ### OBJECTIVE:
 
@@ -27,7 +28,7 @@
 4.Machine should show start and stop on display.
 
 ## Problem definition Version 1.1 
-The petri dish loading machine is designed such that it is portable, the machine should be electricity based and not battery based.  It displays the status of start and stop status on the screen.
+The petri dish loading machine is designed such that it is portable, the machine should be electricity based and not battery based.  It displays the status of start and stop status on the screen. And it should be user friendly.
 
 ### Constraints.
 1.	4 petri plates in every tray.
